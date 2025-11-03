@@ -1,0 +1,8 @@
+{
+  "name": "AI-FIR Vision",
+  "description": "An AI-powered video analysis and FIR automation system to simplify and modernize the FIR filing process. Upload a video of an incident, and the AI will generate an event summary, suggest relevant legal sections, perform an authenticity check, and draft a preliminary First Information Report (FIR).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
